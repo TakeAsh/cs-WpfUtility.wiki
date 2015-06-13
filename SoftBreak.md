@@ -1,7 +1,7 @@
 # SoftBreak
 - realize 'Word Break' and 'Soft Hyphen' in Label of RibbonButton.
-- 'Word Break' tag will be space when the RibbonButton is large, and it will be empty when the RibbonButton is small.
-- 'Soft Hyphen' tag will be hyphen when the RibbonButton is large, and it will be empty when the RibbonButton is small.
+- 'Word Break' tag &#x5b;&#x5b;WBR]] will be space when the button is large, and it will be empty when the button is small.
+- 'Soft Hyphen' tag &#x5b;&#x5b;SHY]] will be hyphen when the button is large, and it will be empty when the button is small.
 
 ## Sample
 - XAML  
