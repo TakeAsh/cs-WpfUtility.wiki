@@ -3,6 +3,10 @@
 - 'Word Break' tag &#x5b;&#x5b;WBR]] will be space when the button is large, and it will be empty when the button is small.
 - 'Soft Hyphen' tag &#x5b;&#x5b;SHY]] will be hyphen when the button is large, and it will be empty when the button is small.
 
+## Constant
+- WordBreakTag: string
+- SoftHyphenTag: string
+
 ## Sample
 - XAML  
 ![XAML](https://raw.githubusercontent.com/TakeAsh/cs-WpfUtility/master/SS/SoftBreakXaml.png "XAML")
