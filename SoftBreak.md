@@ -14,3 +14,6 @@
 ![Large Icon](https://raw.githubusercontent.com/TakeAsh/cs-WpfUtility/master/SS/SoftBreakLarge.png "Large Icon")
 - Small Icon  
 ![Small Icon](https://raw.githubusercontent.com/TakeAsh/cs-WpfUtility/master/SS/SoftBreakSmall.png "Small Icon")
+
+## Links
+- [c# - Wrapping text in TextBlock - Stack Overflow](http://stackoverflow.com/questions/11451312)
