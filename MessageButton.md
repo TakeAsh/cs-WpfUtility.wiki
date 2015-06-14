@@ -1,4 +1,4 @@
-# MessageButton
+# MessageButton - alternative "MessageBox"
 - It can be pinned on window as an icon.
 - It show a text as popup with system sound.
 - A text is closed automatically after several seconds, or opened infinitely.
