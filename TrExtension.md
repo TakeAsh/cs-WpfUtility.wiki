@@ -1,5 +1,5 @@
 # TrExtension - Translation Extension
-- show string resource reflexing language setting.
+- show string resource reflecting language setting.
 - 'Assembly' property, static resouce, dynamic resource, and root element can be used to specify assembly name.
 
 | Item                | Runtime | Design mode    |
