@@ -7,4 +7,4 @@
 - [[ResourceHelper]] returns resource from the CallingAssembly.
 - [[RibbonExtensionMethods]] add helper methods to Ribbon.
 - [[SoftBreak]] realize 'Word Break' and 'Soft Hyphen' in Label of RibbonButton.
-- [[TrExtension]] (Translation Extension) show string resource reflexing language setting.
+- [[TrExtension]] (Translation Extension) show string resource reflecting language setting.
