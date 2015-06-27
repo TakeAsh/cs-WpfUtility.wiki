@@ -1,5 +1,5 @@
 # PaneledTab
-- has 'FormerPanel' and 'LatterPanel' beside TabPanel. You can place buttons or somethings in the panels.  
+- is TabContorl with 'FormerPanel' and 'LatterPanel' beside TabPanel. You can place buttons or somethings in the panels.  
 ![PaneledTab](https://raw.githubusercontent.com/TakeAsh/cs-WpfUtility/master/SS/PaneledTab.png "PaneledTab")
 - supports TabStripPlacement (runtime). TabStripPlacement doesn't work in design mode.
 
