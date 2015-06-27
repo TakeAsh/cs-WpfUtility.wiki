@@ -3,6 +3,7 @@
 
 ## Items
 - [[MessageButton]] is an alternative "MessageBox" that can be pinned on window as an icon.
+- [[PaneledTab]] has 'FormerPanel' and 'LatterPanel' beside TabPanel.
 - [[PlaceHolder]] realize place holder for TextBox and ComboBox in .Net 4.0.
 - [[ResourceHelper]] returns resource from the CallingAssembly.
 - [[RibbonExtensionMethods]] add helper methods to Ribbon.
