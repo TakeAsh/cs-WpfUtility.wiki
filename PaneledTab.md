@@ -3,7 +3,7 @@
 ![PaneledTab](https://raw.githubusercontent.com/TakeAsh/cs-WpfUtility/master/SS/PaneledTab.png "PaneledTab")
 - supports TabStripPlacement (runtime). TabStripPlacement doesn't work in design mode.
 
-# usage sample
+# Sample
 ````xaml
 xmlns:wu="clr-namespace:WpfUtility;assembly=WpfUtility"
 
